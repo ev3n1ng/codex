@@ -126,7 +126,7 @@ function renderRows() {
 }
 
 /* ---------- Routing: #/ (home), #/<category-slug>, #/all (search results) ---------- */
-const qualityFilters = [['all', 'All', () => true], ['8k', '8K', c => c.width >= 7680], ['4k', '4K', c => c.width >= 3840 && c.width < 7680],
+const qualityFilters = [['all', 'All', () => true], ['4k', '4K', c => c.width >= 3840 && c.width < 7680],
   ['hdr', 'HDR', isHdr], ['60fps', '60 fps', c => fps(c) >= 59]];
 let lastKey = null;
 function route() {
